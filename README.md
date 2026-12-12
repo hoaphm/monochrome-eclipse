@@ -1,7 +1,7 @@
 # Monochrome Eclipse
 
-Ink-monochrome terminal theme for **Ghostty** and **Yazi**, sampled from a monochrome
-fantasy wallpaper (black sky, mist white, single eclipse red).
+Ink-monochrome theme for **Ghostty**, **Yazi** and **SketchyBar**, sampled from a
+monochrome fantasy wallpaper (black sky, mist white, single eclipse red).
 
 | Role | Color |
 | --- | --- |
@@ -46,9 +46,24 @@ Two files are part of your own config, so the script does not touch them:
 - `yazi/plugins/age-badge.yazi/main.lua` — if you use `alchezar/age-badge`,
   swap its color constants for the ones in `yazi/age-badge.main.lua`.
 
+### SketchyBar
+
+`sketchybar/palette.lua` is a drop-in replacement for
+`~/.config/sketchybar-omniwm/theme/palette.lua` in the
+[sketchybar-omniwm](https://github.com/hoaphm) setup. Neutral slot names are kept
+(`black`, `base`, `muted`, `text`, …) so `theme/tokens.lua` needs no edit; only
+the values change. The bar body stays opaque black on purpose — tinting it shows
+a seam between two displays.
+
+```sh
+cp sketchybar/palette.lua ~/.config/sketchybar-omniwm/theme/palette.lua
+sketchybar --reload
+```
+
 ## Preview
 
-Ghostty and Yazi share one palette, so terminal and file manager read as one surface.
+Ghostty, Yazi and SketchyBar share one palette, so terminal, file manager and bar
+read as one surface.
 
 ## Notes
 
