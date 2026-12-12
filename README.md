@@ -67,7 +67,7 @@ read as one surface.
 
 ## Notes
 
-- Tested on Ghostty 1.3.x, Yazi 26.9.1 and SketchyBar 2.23 (macOS, `display-p3`).
+- Tested on Ghostty 1.3.x, Yazi 26.9.1 and SketchyBar 2.24.1 (macOS, `display-p3`).
 - Ghostty config keeps `background-opacity` / `background-blur` untouched; the
   theme only supplies colors.
 - The Blade Runner bloom shaders lock their background to `#141A28`, so they are
