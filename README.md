@@ -49,8 +49,8 @@ Two files are part of your own config, so the script does not touch them:
 ### SketchyBar
 
 `sketchybar/palette.lua` is a drop-in replacement for
-`~/.config/sketchybar-omniwm/theme/palette.lua` in the
-[sketchybar-omniwm](https://github.com/hoaphm) setup. Neutral slot names are kept
+`~/.config/sketchybar-omniwm/theme/palette.lua` (the sketchybar-omniwm setup).
+Neutral slot names are kept
 (`black`, `base`, `muted`, `text`, …) so `theme/tokens.lua` needs no edit; only
 the values change. The bar body stays opaque black on purpose — tinting it shows
 a seam between two displays.
@@ -67,7 +67,7 @@ read as one surface.
 
 ## Notes
 
-- Tested on Ghostty 1.3.x and Yazi 26.9.1 (macOS, `display-p3`).
+- Tested on Ghostty 1.3.x, Yazi 26.9.1 and SketchyBar 2.23 (macOS, `display-p3`).
 - Ghostty config keeps `background-opacity` / `background-blur` untouched; the
   theme only supplies colors.
 - The Blade Runner bloom shaders lock their background to `#141A28`, so they are
