@@ -1,0 +1,48 @@
+-- Yatline theme: Monochrome Eclipse (sampled from the wallpaper).
+-- Cả theme_dark lẫn theme_light trỏ cùng palette: Yazi chọn nhánh theo
+-- rt.term.light (yatline main.lua:1337-1339), còn `theme` bị bỏ qua khi
+-- theme_dark/theme_light tồn tại.
+local mono = {
+  style_a = {
+    fg = "#070C0F",
+    bg_mode = { normal = "#B6CFCE", select = "#DED2AE", un_set = "#E0655A" },
+  },
+  style_b = { bg = "#12191D", fg = "#A3BCCB" },
+  style_c = { bg = "#101520", fg = "#6E7F82" },
+
+  permissions_t_fg = "#D9E2E2",
+  permissions_r_fg = "#8FAFAE",
+  permissions_w_fg = "#E0655A",
+  permissions_x_fg = "#A3BCCB",
+  permissions_s_fg = "#4E5C5F",
+
+  selected = { icon = "", fg = "#DED2AE" },
+  copied = { icon = "", fg = "#8FAFAE" },
+  cut = { icon = "", fg = "#B5483F" },
+
+  files = { icon = "", fg = "#A3BCCB" },
+  filtereds = { icon = "", fg = "#4E5C5F" },
+
+  total = { icon = "󰮍", fg = "#B6CFCE" },
+  success = { icon = "", fg = "#8FAFAE" },
+  failed = { icon = "", fg = "#B5483F" },
+}
+
+require("yatline"):setup({
+  section_separator = { open = "", close = "" },
+  inverse_separator = { open = "", close = "" },
+  part_separator = { open = "", close = "" },
+
+  show_background = false,
+
+  theme_dark = mono,
+  theme_light = mono,
+})
+
+require("yamb"):setup {
+  bookmarks = {},
+  jump_notify = true,
+  cli = "fzf",
+  keys = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  path = os.getenv("HOME") .. "/.config/yazi/bookmark",
+}

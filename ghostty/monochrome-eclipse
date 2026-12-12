@@ -1,0 +1,27 @@
+# Monochrome Eclipse — sampled from the ink-painting wallpaper
+# (black sky #010405, mist white #F9FFFF, eclipse red #A74741, stone gray #49595D).
+# Ink monochrome base, single red accent for errors and the cursor.
+
+background = #070C0F
+foreground = #D9E2E2
+cursor-color = #B5483F
+cursor-text = #070C0F
+selection-background = #22343A
+selection-foreground = #F2F7F7
+
+palette = 0=#12191D
+palette = 1=#B5483F
+palette = 2=#8FA88F
+palette = 3=#C4B48A
+palette = 4=#7E96A8
+palette = 5=#A88A9E
+palette = 6=#8FAFAE
+palette = 7=#C7D0D0
+palette = 8=#3A464B
+palette = 9=#E0655A
+palette = 10=#B3C7B0
+palette = 11=#DED2AE
+palette = 12=#A3BCCB
+palette = 13=#C9AEC0
+palette = 14=#B6CFCE
+palette = 15=#FFFFFF

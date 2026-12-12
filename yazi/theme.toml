@@ -1,0 +1,129 @@
+# Monochrome Eclipse — ink monochrome theme sampled from the wallpaper.
+# Palette inlined vì Yazi 26.9.1 không nạp flavor.toml từ flavors/.
+# Pairs with the Ghostty theme monochrome-eclipse: bg #070C0F, fg #D9E2E2, red #B5483F.
+
+[mgr]
+cwd            = { fg = "#B6CFCE" }
+find_keyword   = { fg = "#C4B48A", bold = true, italic = true, underline = true }
+find_position  = { fg = "#070C0F", bg = "#DED2AE", bold = true }
+symlink_target = { fg = "#A3BCCB", italic = true }
+marker_copied   = { fg = "#8FAFAE", bg = "#8FAFAE" }
+marker_cut      = { fg = "#B5483F", bg = "#B5483F" }
+marker_marked   = { fg = "#DED2AE", bg = "#DED2AE" }
+marker_selected = { fg = "#A3BCCB", bg = "#A3BCCB" }
+count_copied   = { fg = "#070C0F", bg = "#8FAFAE" }
+count_cut      = { fg = "#D9E2E2", bg = "#B5483F" }
+count_selected = { fg = "#070C0F", bg = "#A3BCCB" }
+border_symbol = "│"
+border_style  = { fg = "#1F2A2E" }
+
+[tabs]
+active   = { fg = "#070C0F", bg = "#B6CFCE", bold = true }
+inactive = { fg = "#6E7F82", bg = "#12191D" }
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+[mode]
+normal_main = { fg = "#070C0F", bg = "#B6CFCE", bold = true }
+normal_alt  = { fg = "#B6CFCE", bg = "#12191D" }
+select_main = { fg = "#070C0F", bg = "#DED2AE", bold = true }
+select_alt  = { fg = "#DED2AE", bg = "#12191D" }
+unset_main  = { fg = "#070C0F", bg = "#E0655A", bold = true }
+unset_alt   = { fg = "#E0655A", bg = "#12191D" }
+
+[indicator]
+parent  = { reversed = true }
+current = { reversed = true }
+preview = { underline = true }
+padding = { open = "█", close = "█" }
+
+[status]
+overall      = { }
+sep_left     = { open = "", close = "" }
+sep_right    = { open = "", close = "" }
+perm_sep     = { fg = "#26332F" }
+perm_type    = { fg = "#4E5C5F" }
+perm_read    = { fg = "#8FAFAE" }
+perm_write   = { fg = "#E0655A" }
+perm_exec    = { fg = "#A3BCCB" }
+progress_label  = { fg = "#D9E2E2", bold = true }
+progress_normal = { fg = "#1F2A2E", bg = "#12191D" }
+progress_error  = { fg = "#B5483F", bg = "#12191D" }
+
+[which]
+cols = 3
+mask = { bg = "#12191D" }
+cand = { fg = "#B6CFCE" }
+rest = { fg = "#4E5C5F" }
+desc = { fg = "#A3BCCB" }
+separator = " "
+separator_style = { fg = "#16201F" }
+
+[confirm]
+border     = { fg = "#1F2A2E" }
+title      = { fg = "#DED2AE" }
+body       = { fg = "#D9E2E2" }
+list       = { fg = "#A3BCCB" }
+btn_yes    = { reversed = true, fg = "#8FAFAE" }
+btn_no     = {}
+btn_labels = [ "  [Y]es  ", "  (N)o  " ]
+
+[spot]
+border   = { fg = "#1F2A2E" }
+title    = { fg = "#DED2AE" }
+tbl_col  = { fg = "#B6CFCE" }
+tbl_cell = { fg = "#D9E2E2", reversed = true }
+
+[notify]
+title_info  = { fg = "#8FAFAE" }
+title_warn  = { fg = "#C4B48A" }
+title_error = { fg = "#B5483F" }
+
+[pick]
+border   = { fg = "#1F2A2E" }
+active   = { fg = "#B6CFCE", bold = true }
+inactive = { fg = "#6E7F82" }
+
+[input]
+border   = { fg = "#A3BCCB" }
+title    = { fg = "#DED2AE" }
+value    = { fg = "#D9E2E2" }
+selected = { reversed = true }
+
+[cmp]
+border   = { fg = "#1F2A2E" }
+active   = { reversed = true, fg = "#B6CFCE" }
+inactive = { fg = "#6E7F82" }
+
+[tasks]
+border  = { fg = "#1F2A2E" }
+title   = { fg = "#DED2AE" }
+hovered = { underline = true }
+
+[help]
+on      = { fg = "#DED2AE" }
+run     = { fg = "#B6CFCE" }
+desc    = { fg = "#D9E2E2" }
+hovered = { reversed = true, bold = true }
+footer  = { fg = "#070C0F", bg = "#1F2A2E" }
+
+[filetype]
+rules = [
+  { mime = "image/*", fg = "#C9AEC0" },
+  { mime = "{audio,video}/*", fg = "#DED2AE" },
+  { mime = "application/*zip", fg = "#E0655A" },
+  { mime = "application/x-{tar,bzip*,7z-compressed,xz,rar}", fg = "#E0655A" },
+  { mime = "application/{pdf,doc,rtf,vnd.*}", fg = "#C4B48A" },
+  { mime = "text/*", fg = "#D9E2E2" },
+  { url = "*.{rs,go,py,js,ts,lua,sh}", fg = "#B6CFCE" },
+  { url = "*.{json,toml,yaml,yml}", fg = "#C4B48A" },
+  { url = "*.{md,txt}", fg = "#A3BCCB" },
+  { url = "*", fg = "#D9E2E2" },
+  { url = "*/", fg = "#A3BCCB" },
+]
+
+[icon]
+prepend_conds = [
+  { if = "dir & hovered", text = "\ue5fe", fg = "#A3BCCB" },
+  { if = "dir", text = "\ue5ff", fg = "#A3BCCB" },
+]
